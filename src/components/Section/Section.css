@@ -1,0 +1,10 @@
+.section {
+  padding: 1rem;
+  display: grid;
+  place-items: center;
+}
+
+.section img {
+  max-width: 100%;
+  height: auto;
+}

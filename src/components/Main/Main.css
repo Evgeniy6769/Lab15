@@ -1,0 +1,13 @@
+.main {
+  display: grid;
+  grid-template-columns: 1fr 3fr 1fr;
+  min-height: calc(100vh - 120px); /* зависит от высоты Header и Footer */
+}
+
+.main > * {
+  border-left: 1px solid #ccc;
+}
+
+.main > *:first-child {
+  border-left: none;
+}
